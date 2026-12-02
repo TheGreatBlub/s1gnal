@@ -1,16 +1,13 @@
 import { useState } from 'react'
+import Header from './components/Header'
 import './App.css'
 
 function App() {
   return (
     <>
       <section id="center">
-        <div className="hero">
-
-        </div>
         <div>
-          <h1>S1GNAL</h1>
-          <p>RELAY-7 Communications Network</p>
+          <Header />
           <p>System online. Awaiting transmissions.</p>
         </div>
       </section>
