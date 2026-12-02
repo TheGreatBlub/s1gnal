@@ -1,11 +1,20 @@
 import Header from './components/Header'
+import Sidebar from './components/Sidebar'
+import PostFeed from './components/PostFeed'
+import StatusBar from './components/StatusBar'
 import './App.css'
 
 function App() {
   return (
     <>
           <Header />
-          <p>System online. Awaiting transmissions.</p>
+
+          <div className="app-layout">
+            <Sidebar />
+            <PostFeed />
+          </div>
+
+          <StatusBar />
     </>
   )
 }
