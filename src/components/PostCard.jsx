@@ -1,14 +1,12 @@
-function PostCard(props) {
+function PostCard({ title, subreddit, author, score, commentCount }) {
  return (
-    <>
         <article>
-            <h3>{props.title}</h3>
-            <p>{props.subreddit}</p>
-            <p>{props.author}</p>
-            <p>{props.score}</p>
-            <p>{props.commentCount}</p>
+            <h3>{title}</h3>
+            <p>{subreddit}</p>
+            <p>{author}</p>
+            <p>{score}</p>
+            <p>{commentCount}</p>
         </article>
-    </>
  )
 }
 
